@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001405684510",
+    "project_id": "expence-app-040794",
+    "storage_bucket": "expence-app-040794.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001405684510:android:5679aadc4e4a8928b8c70f",
+        "android_client_info": {
+          "package_name": "com.antigravity.antigravity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXqSxqqprf9aLmhjtE1MFSvlKBWyUO-y0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
